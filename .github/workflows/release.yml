@@ -96,7 +96,7 @@ jobs:
           output-file: dist/tpt-pay-core.spdx.json
 
       - name: Build provenance (SLSA)
-        uses: actions/attest-build-provenance@v2
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: dist/tpt-pay-server-linux-*
 
