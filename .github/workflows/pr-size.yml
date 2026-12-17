@@ -15,7 +15,7 @@ jobs:
       # pull_request_target runs with write access, so this job never checks out or runs code
       # from the pull request. It only reads the changed-file list through the API and sets one
       # size label.
-      - uses: actions/github-script@v7
+      - uses: actions/github-script@v9
         with:
           script: |
             // Lockfiles and generated files are excluded: a dependency bump or a regenerated
